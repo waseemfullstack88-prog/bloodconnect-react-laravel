@@ -1,0 +1,421 @@
+/* ==========================================================================
+   BloodConnect Design System (Matching Documentation UI)
+   ========================================================================== */
+
+:root {
+    --primary-blood: #E63946;
+    --primary-red: #dc3545;
+    --primary-red-hover: #c82333;
+    --navy-dark: #1b2a4a;
+    --navy-header: #1D3557;
+    --bg-mint: #eef7ee;
+    --accent-light: #F1FAEE;
+    --bg-auth: #fff5f5;
+    --card-bg: #ffffff;
+    --card-border: #e9ecef;
+    --card-radius: 16px;
+    --pill-radius: 24px;
+    --text-dark: #212529;
+    --text-muted: #6c757d;
+    --gradient-blood: linear-gradient(135deg, #E63946 0%, #A81C26 100%);
+}
+
+.btn-premium {
+    background: var(--gradient-blood);
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 26px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(230, 57, 70, 0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.35);
+    color: white !important;
+}
+
+.btn-premium-outline {
+    background: transparent;
+    color: var(--primary-blood) !important;
+    border: 2px solid var(--primary-blood);
+    border-radius: 12px;
+    padding: 8px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-premium-outline:hover {
+    background: var(--primary-blood);
+    color: white !important;
+}
+
+.reveal {
+    animation: revealUp 0.6s ease forwards;
+}
+
+@keyframes revealUp {
+    from { transform: translateY(18px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-mint);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Background overrides for auth pages */
+.auth-page-bg {
+    background-color: var(--bg-auth) !important;
+}
+
+h1, h2, h3, h4, h5, h6, .display-font {
+    font-family: 'Plus Jakarta Sans', 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   Navbar
+   ========================================================================== */
+.site-navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.site-navbar .navbar-brand {
+    font-weight: 800;
+    font-size: 1.35rem;
+    color: var(--primary-red) !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.site-navbar .nav-link {
+    font-weight: 600;
+    color: #495057 !important;
+    padding: 6px 14px !important;
+    border-radius: var(--pill-radius);
+    transition: all 0.2s ease;
+    margin: 0 2px;
+}
+
+.site-navbar .nav-link:hover {
+    color: var(--primary-red) !important;
+}
+
+.site-navbar .nav-link.active {
+    background-color: #fff0f1 !important;
+    color: var(--primary-red) !important;
+}
+
+.admin-badge-link {
+    background-color: #fff0f1;
+    color: var(--primary-red) !important;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.2s;
+}
+
+.admin-badge-link:hover {
+    background-color: #ffe0e3;
+}
+
+.btn-user-pill {
+    border: 1.5px solid var(--primary-red);
+    color: #212529;
+    background: transparent;
+    border-radius: var(--pill-radius);
+    padding: 6px 16px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.btn-user-pill:hover, .btn-user-pill:focus {
+    background: #fff0f1;
+    color: var(--primary-red);
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn-red {
+    background-color: var(--primary-red);
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.btn-red:hover {
+    background-color: var(--primary-red-hover);
+    color: #ffffff !important;
+}
+
+.btn-red-pill {
+    background-color: var(--primary-red);
+    color: #ffffff !important;
+    border: none;
+    border-radius: var(--pill-radius);
+    padding: 8px 24px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.btn-red-pill:hover {
+    background-color: var(--primary-red-hover);
+    color: #ffffff !important;
+}
+
+.btn-outline-pill {
+    background-color: #ffffff;
+    color: #495057 !important;
+    border: 1px solid #ced4da;
+    border-radius: var(--pill-radius);
+    padding: 6px 18px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.btn-outline-pill:hover {
+    background-color: #f8f9fa;
+    border-color: #adb5bd;
+    color: #212529 !important;
+}
+
+/* ==========================================================================
+   Cards & Content Containers
+   ========================================================================== */
+.white-card {
+    background: #ffffff;
+    border: 1px solid var(--card-border);
+    border-radius: var(--card-radius);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.glass-card {
+    background: #ffffff;
+    border: 1px solid var(--card-border);
+    border-radius: var(--card-radius);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+/* Dark Navy Card Header on Auth & Request Forms */
+.card-header-navy {
+    background: var(--navy-header);
+    color: #ffffff;
+    padding: 32px 24px 24px;
+    border-radius: var(--card-radius) var(--card-radius) 0 0;
+    text-align: center;
+}
+
+.card-header-navy h3 {
+    margin: 8px 0 2px;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.card-header-navy .subtitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* ==========================================================================
+   Badges & Labels
+   ========================================================================== */
+.badge-blood-pill {
+    background-color: #fff0f1;
+    color: var(--primary-red);
+    font-weight: 800;
+    border-radius: var(--pill-radius);
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge-blood-square {
+    width: 56px;
+    height: 56px;
+    background-color: var(--primary-red);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge-status-completed {
+    background-color: #0d8a57;
+    color: #ffffff;
+    border-radius: var(--pill-radius);
+    padding: 4px 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.badge-role-donor {
+    background-color: #0d8a57;
+    color: #ffffff;
+    border-radius: var(--pill-radius);
+    padding: 4px 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.badge-role-recipient {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border-radius: var(--pill-radius);
+    padding: 4px 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.badge-role-admin {
+    background-color: #212529;
+    color: #ffffff;
+    border-radius: var(--pill-radius);
+    padding: 4px 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.avatar-initials-red {
+    width: 36px;
+    height: 36px;
+    background-color: var(--primary-red);
+    color: #ffffff;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-initials-blue {
+    width: 36px;
+    height: 36px;
+    background-color: #1b2a4a;
+    color: #ffffff;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   Footer (Exact match with red stripe & navy body)
+   ========================================================================== */
+.site-footer {
+    margin-top: auto;
+    background-color: var(--navy-dark);
+    color: #ffffff;
+    border-top: 3.5px solid var(--primary-red);
+    padding: 48px 0 24px;
+}
+
+.site-footer h6 {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.site-footer p, .site-footer a, .site-footer li {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.875rem;
+    text-decoration: none;
+    line-height: 1.7;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   Yellow SOP Disclaimer Box (Login & Register)
+   ========================================================================== */
+.alert-sop {
+    background-color: #fff9db;
+    border: 1px solid #ffe066;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.825rem;
+    color: #495057;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.alert-sop .title {
+    font-weight: 700;
+    color: #d48806;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.alert-sop ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.alert-sop li {
+    margin-bottom: 3px;
+}
